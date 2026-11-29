@@ -6,7 +6,7 @@ import { PageBanner } from '../components/layout/PageBanner'
 import { AboutSection } from '../components/sections/AboutSection'
 import { DonationSection } from '../components/sections/DonationSection'
 import { GallerySection } from '../components/sections/GallerySection'
-import { ImamSection } from '../components/sections/ImamSection'
+import { MosqueHistorySection } from '../components/sections/MosqueHistorySection'
 import { MosqueDetailsSection } from '../components/sections/MosqueDetailsSection'
 import { NoticesSection } from '../components/sections/NoticesSection'
 import { ProgrammeGrid } from '../components/sections/ProgrammeSection'
@@ -46,7 +46,7 @@ export function ContentPage({ locale, page, t, now, date, schedules, friday, sta
     {page === 'rreth' && <>
       <AboutSection locale={locale} t={t} full />
       <MosqueDetailsSection locale={locale} t={t} />
-      <ImamSection locale={locale} t={t} />
+      <MosqueHistorySection t={t} />
       <GallerySection locale={locale} t={t} full />
     </>}
     {page === 'vizita' && <VisitSection locale={locale} t={t} full />}

@@ -1,0 +1,15 @@
+.section-mosque-history{background:#102a31;color:#f7f3ea}
+.section-mosque-history .section-heading h2{color:#f7f3ea}
+.section-mosque-history .section-heading p{color:#bdc8c3}
+.section-mosque-history .eyebrow{color:#d8bd8f}
+.mosque-history-timeline{position:relative;display:grid;gap:18px;max-width:900px;margin:42px auto 0;padding:0;list-style:none}
+.mosque-history-timeline:before{position:absolute;top:38px;bottom:38px;left:28px;width:1px;background:rgba(216,189,143,.5);content:''}
+.mosque-history-item{position:relative;display:grid;grid-template-columns:58px minmax(0,1fr);align-items:start;gap:22px}
+.mosque-history-number{z-index:1;display:grid;place-items:center;width:58px;height:58px;border:1px solid #d8bd8f;border-radius:50%;background:#102a31;color:#e4caa4;font-size:12px;font-weight:800;letter-spacing:.06em}
+.mosque-history-card{padding:25px 30px;border:1px solid rgba(228,202,164,.2);border-radius:13px;background:#173740;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.mosque-history-card h3{margin:0 0 10px;color:#f2dfbf;font-size:22px;line-height:1.2}
+.mosque-history-card p{max-width:670px;margin:0;color:#d0d8d4;font-size:14px;line-height:1.8}
+.mosque-history-sources{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;max-width:900px;margin:25px auto 0;padding-left:80px;color:#bdc8c3;font-size:12px}
+.mosque-history-sources>span{font-weight:750;color:#e4caa4}
+.mosque-history-sources a{color:#f2dfbf;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.mosque-history-timeline{gap:14px;margin-top:30px}.mosque-history-item{grid-template-columns:42px minmax(0,1fr);gap:13px}.mosque-history-timeline:before{left:20px}.mosque-history-number{width:42px;height:42px;font-size:10px}.mosque-history-card{padding:20px 19px}.mosque-history-card h3{font-size:19px}.mosque-history-card p{font-size:13px}.mosque-history-sources{align-items:flex-start;flex-direction:column;gap:10px;padding-left:55px}}

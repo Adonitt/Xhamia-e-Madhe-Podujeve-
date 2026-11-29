@@ -23,8 +23,8 @@ export const notices: MosqueNotice[] = [
     id: 'ligjerata-e-diele-2026-11-23',
     date: '2026-11-15',
     title: {
-      sq: 'Ligjërata për xhematin',
-      en: 'Talks for the congregation',
+      sq: 'Ligjëratë: “Kurani në jetët tona”',
+      en: 'Lecture: “The Qur’an in Our Lives”',
     },
     body: {
       sq: 'Ligjëratat mbahen çdo të diel pas namazit të jacisë, për meshkuj dhe gra.',

@@ -18,12 +18,6 @@ export type BankTransferDetails = {
   swiftBic: string | null
 }
 
-export type ImamProfile = {
-  name: string | null
-  photoUrl: string | null
-  biography: { sq: string | null; en: string | null }
-}
-
 export const mosqueConfig = {
   name: 'Xhamia e Madhe',
   city: 'Podujevë',
@@ -43,12 +37,6 @@ export const mosqueConfig = {
     iban: null,
     swiftBic: null,
   } satisfies BankTransferDetails,
-  /** Add the imam's confirmed profile details when they are available. */
-  imam: {
-    name: null,
-    photoUrl: null,
-    biography: { sq: null, en: null },
-  } satisfies ImamProfile,
   bikCalendarUrl: 'https://bislame.net/takvimi/',
   /** Optional mosque-approved overrides; BIK daily times load automatically through /api/prayer-times. */
   prayerTimes: [] as DailyPrayerTimes[],

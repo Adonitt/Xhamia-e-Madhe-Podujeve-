@@ -12,6 +12,7 @@ import { NoticesSection } from '../components/sections/NoticesSection'
 import { ProgrammeGrid } from '../components/sections/ProgrammeSection'
 import { ScheduleSection } from '../components/sections/ScheduleSection'
 import { VisitSection } from '../components/sections/VisitSection'
+import { YouTubeVideosSection } from '../components/sections/YouTubeSection'
 
 type ContentPageProps = {
   locale: Locale
@@ -43,6 +44,7 @@ export function ContentPage({ locale, page, t, now, date, schedules, friday, sta
     />}
     {page === 'aktivitetet' && <ProgrammeGrid locale={locale} t={t} full />}
     {page === 'njoftimet' && <NoticesSection locale={locale} t={t} full />}
+    {page === 'videot' && <YouTubeVideosSection locale={locale} t={t} />}
     {page === 'rreth' && <>
       <AboutSection locale={locale} t={t} full />
       <MosqueDetailsSection locale={locale} t={t} />

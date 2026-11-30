@@ -7,6 +7,7 @@ import { DonationSection } from '../components/sections/DonationSection'
 import { Hero } from '../components/sections/HeroSection'
 import { NoticesSection } from '../components/sections/NoticesSection'
 import { ProgrammeGrid } from '../components/sections/ProgrammeSection'
+import { YouTubeCallout } from '../components/sections/YouTubeSection'
 import { ScheduleSection } from '../components/sections/ScheduleSection'
 import { VisitSection } from '../components/sections/VisitSection'
 
@@ -38,6 +39,7 @@ export function HomePage({ locale, t, now, today, schedules, friday, status, sou
     />
     <ProgrammeGrid locale={locale} t={t} />
     <NoticesSection locale={locale} t={t} />
+    <YouTubeCallout locale={locale} t={t} />
     <AboutSection locale={locale} t={t} />
     <DonationSection locale={locale} t={t} />
     <VisitSection locale={locale} t={t} />

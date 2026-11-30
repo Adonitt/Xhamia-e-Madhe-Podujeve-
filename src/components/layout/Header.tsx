@@ -5,7 +5,7 @@ import { mosqueConfig } from '../../config'
 import type { Copy } from '../../types'
 import { ArchMark, ArrowIcon } from '../shared/Icons'
 
-const navPages: PageKey[] = ['orari', 'aktivitetet', 'njoftimet', 'rreth', 'vizita']
+const navPages = ['orari', 'aktivitetet', 'njoftimet', 'rreth', 'vizita'] as const
 
 export function Header({ locale, page, t }: { locale: Locale; page: PageKey; t: Copy }) {
   const [open, setOpen] = useState(false)
@@ -29,6 +29,7 @@ export function Header({ locale, page, t }: { locale: Locale; page: PageKey; t: 
         <nav id="main-navigation" className={open ? 'main-nav main-nav-open' : 'main-nav'} aria-label={locale === 'sq' ? 'Navigimi kryesor' : 'Main navigation'}>
           {navPages.map((key) => <Link key={key} className={page === key ? 'nav-link active' : 'nav-link'} to={pagePath(locale, key)} aria-current={page === key ? 'page' : undefined}>{t.nav[key]}</Link>)}
           <Link className={location.hash === '#gallery' ? 'nav-link active' : 'nav-link'} to={`${pagePath(locale, 'rreth')}#gallery`}>{t.nav.gallery}</Link>
+          <Link className={page === 'videot' ? 'nav-link active' : 'nav-link'} to={pagePath(locale, 'videot')} aria-current={page === 'videot' ? 'page' : undefined}>{t.nav.videot}</Link>
           <Link className="nav-donate mobile-only" to={pagePath(locale, 'kontribuo')}>{t.nav.kontribuo}</Link>
         </nav>
         <div className="header-actions">

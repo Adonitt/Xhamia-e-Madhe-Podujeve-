@@ -7,7 +7,6 @@ import { AboutSection } from '../components/sections/AboutSection'
 import { DonationSection } from '../components/sections/DonationSection'
 import { GallerySection } from '../components/sections/GallerySection'
 import { MosqueHistorySection } from '../components/sections/MosqueHistorySection'
-import { MosqueDetailsSection } from '../components/sections/MosqueDetailsSection'
 import { NoticesSection } from '../components/sections/NoticesSection'
 import { ProgrammeGrid } from '../components/sections/ProgrammeSection'
 import { ScheduleSection } from '../components/sections/ScheduleSection'
@@ -47,7 +46,6 @@ export function ContentPage({ locale, page, t, now, date, schedules, friday, sta
     {page === 'videot' && <YouTubeVideosSection locale={locale} t={t} />}
     {page === 'rreth' && <>
       <AboutSection locale={locale} t={t} full />
-      <MosqueDetailsSection locale={locale} t={t} />
       <MosqueHistorySection t={t} />
       <GallerySection locale={locale} t={t} full />
     </>}

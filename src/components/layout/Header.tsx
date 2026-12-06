@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { pagePath, type Locale, type PageKey } from '../../content'
 import { mosqueConfig } from '../../config'
 import type { Copy } from '../../types'
-import { ArchMark, ArrowIcon } from '../shared/Icons'
+import { ArrowIcon } from '../shared/Icons'
 
 const navPages = ['orari', 'aktivitetet', 'njoftimet', 'rreth', 'vizita'] as const
 
@@ -25,7 +25,7 @@ export function Header({ locale, page, t }: { locale: Locale; page: PageKey; t: 
         <Link className="brand" to={pagePath(locale, 'home')} aria-label={`${mosqueConfig.name} — ${t.nav.home}`} onClick={() => {
           if (page === 'home') window.scrollTo({ top: 0, behavior: 'smooth' })
         }}>
-          <ArchMark />
+          <img className="brand-logo" src="/assets/xhamia-logo.png" alt="" />
           <span className="brand-text"><strong>{locale === 'sq' ? 'Xhamia e Madhe' : 'The Grand Mosque'}</strong><small>{t.brandTag}</small></span>
         </Link>
         <nav id="main-navigation" className={open ? 'main-nav main-nav-open' : 'main-nav'} aria-label={locale === 'sq' ? 'Navigimi kryesor' : 'Main navigation'}>

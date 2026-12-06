@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
 import { copy, pagePath, type Locale, type PageKey } from '../content'
 import { mosqueConfig } from '../config'
 import { kosovoDateKey } from '../prayer'
@@ -7,6 +7,7 @@ import { useBikData } from '../useBikData'
 import { useClock } from '../hooks/useClock'
 import { Footer } from '../components/layout/Footer'
 import { Header } from '../components/layout/Header'
+import { MobileQuickNav } from '../components/layout/MobileQuickNav'
 import { ContentPage } from '../pages/ContentPage'
 import { HomePage } from '../pages/HomePage'
 
@@ -71,6 +72,6 @@ export function SiteApp({ locale, page }: { locale: Locale; page: PageKey }) {
           />}
     </main>
     <Footer locale={locale} t={t} />
-    <div className="mobile-quick"><Link to={pagePath(locale, 'orari')}>{t.nav.orari}</Link><Link to={pagePath(locale, 'vizita')}>{t.nav.vizita}</Link><Link to={pagePath(locale, 'kontribuo')}>{t.nav.kontribuo}</Link></div>
+    <MobileQuickNav locale={locale} page={page} t={t} />
   </>
 }

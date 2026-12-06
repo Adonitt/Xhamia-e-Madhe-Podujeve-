@@ -22,7 +22,9 @@ export function Header({ locale, page, t }: { locale: Locale; page: PageKey; t: 
     <a className="skip-link" href="#main">{t.skip}</a>
     <header className="site-header">
       <div className="container header-inner">
-        <Link className="brand" to={pagePath(locale, 'home')} aria-label={`${mosqueConfig.name} — ${t.nav.home}`}>
+        <Link className="brand" to={pagePath(locale, 'home')} aria-label={`${mosqueConfig.name} — ${t.nav.home}`} onClick={() => {
+          if (page === 'home') window.scrollTo({ top: 0, behavior: 'smooth' })
+        }}>
           <ArchMark />
           <span className="brand-text"><strong>{locale === 'sq' ? 'Xhamia e Madhe' : 'The Grand Mosque'}</strong><small>{t.brandTag}</small></span>
         </Link>

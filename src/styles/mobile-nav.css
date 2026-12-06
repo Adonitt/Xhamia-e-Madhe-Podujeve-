@@ -1,0 +1,85 @@
+.mobile-quick-backdrop{display:none}
+
+@media(max-width:600px){
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+  .mobile-quick{
+    position:fixed;
+    inset:auto 0 0;
+    z-index:90;
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    min-height:calc(68px + env(safe-area-inset-bottom,0px));
+    padding:5px 5px env(safe-area-inset-bottom,0px);
+    box-sizing:border-box;
+    border-top:1px solid rgba(217,214,203,.9);
+    background:rgba(250,249,245,.97);
+    box-shadow:0 -8px 26px rgba(16,35,45,.12);
+    -webkit-backdrop-filter:blur(16px);
+    backdrop-filter:blur(16px);
+  }
+  .mobile-quick-link{
+    min-width:0;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:3px;
+    padding:4px 2px 2px;
+    border:0;
+    border-radius:12px;
+    background:transparent;
+    color:#617078;
+    text-decoration:none;
+    font-family:inherit;
+    font-size:9px;
+    font-weight:650;
+    line-height:1.15;
+    cursor:pointer;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .mobile-quick-link.active{color:#9a6d39}
+  .mobile-quick-link.active .mobile-quick-icon{stroke-width:2.2}
+  .mobile-quick a.mobile-quick-link{display:flex;border:0;color:#617078;font-size:9px;font-weight:650}
+  .mobile-quick-link:focus-visible,.mobile-quick-menu-link:focus-visible{outline:2px solid #ad7c45;outline-offset:1px}
+  .mobile-quick-icon{display:block;width:21px;height:21px;flex:none}
+  .mobile-quick-link span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mobile-quick-backdrop{
+    display:block;
+    position:fixed;
+    inset:0;
+    z-index:89;
+    width:100%;
+    height:100%;
+    border:0;
+    background:rgba(13,28,35,.28);
+  }
+  .mobile-quick-menu{
+    position:absolute;
+    right:9px;
+    bottom:calc(100% + 10px);
+    z-index:91;
+    display:grid;
+    gap:3px;
+    width:min(255px,calc(100vw - 24px));
+    padding:8px;
+    border:1px solid #e6e1d5;
+    border-radius:18px;
+    background:#fffefa;
+    box-shadow:0 16px 45px rgba(16,35,45,.2);
+  }
+  .mobile-quick-menu-link{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    min-height:46px;
+    padding:0 12px;
+    border-radius:12px;
+    color:#253b43;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:650;
+  }
+  .mobile-quick-menu-link .mobile-quick-icon{width:20px;height:20px;color:#718087}
+  .mobile-quick-menu-link.active{background:#f3eee4;color:#8d6334}
+  .mobile-quick-menu-link.active .mobile-quick-icon{color:#9a6d39}
+}

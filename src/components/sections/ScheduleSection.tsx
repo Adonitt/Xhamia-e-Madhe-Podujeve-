@@ -17,7 +17,6 @@ function PrayerTable({ locale, t, now, date, schedules, status }: { locale: Loca
   const fridayTime = schedule && isFridayDate(date) ? fridayPrayerTimeFromDhuhr(schedule.begins.dhuhr) : null
   const nextName = next?.key === 'jumuah' ? t.fridayTitle : next ? t.prayerNames[next.key] : ''
   const additionalTimes = [
-    ...(schedule?.imsak ? [{ label: t.imsak, time: schedule.imsak }] : []),
     ...(schedule?.sunrise ? [{ label: t.prayerNames.sunrise, time: schedule.sunrise }] : []),
     ...(fridayTime ? [{ label: t.fridayTitle, time: fridayTime }] : []),
   ]
@@ -34,6 +33,10 @@ function PrayerTable({ locale, t, now, date, schedules, status }: { locale: Loca
       {next && <div className="next-prayer-time"><span>{t.starts}</span><time dateTime={next.begins}>{next.begins}</time></div>}
     </div>}
     <div className="prayer-time-grid" aria-label={t.scheduleHeading}>
+      {schedule?.imsak && <article className="prayer-time-card prayer-time-imsak">
+        <h3>{t.imsak}</h3>
+        <time dateTime={schedule.imsak}>{schedule.imsak}</time>
+      </article>}
       {prayerKeys.map((key) => {
         const active = Boolean(next && next.date === date && (next.key === key || (key === 'dhuhr' && next.key === 'jumuah')))
         return <article className={active ? 'prayer-time-card is-next' : 'prayer-time-card'} key={key}>

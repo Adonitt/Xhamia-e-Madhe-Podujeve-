@@ -22,6 +22,8 @@
 .donation-detail-iban .donation-detail-pending{font-family:'DM Sans Variable',Arial,sans-serif;font-size:11px;letter-spacing:0}
 .donation-mosque-info{display:grid;gap:8px;margin-top:12px;padding:17px 18px;border:1px solid rgba(228,202,164,.2);border-radius:11px;background:rgba(255,255,255,.055)}
 .donation-mosque-info>span{color:#e4caa4;font-size:9px;font-weight:850;letter-spacing:.17em;text-transform:uppercase}
+.donation-mosque-info>.donation-contact-heading{text-transform:none;letter-spacing:0;font-size:11px;line-height:1.5}
+.donation-mosque-info>strong{color:#f1eee7;font-size:14px;font-weight:700}
 .donation-mosque-info a{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#f1eee7;font-size:12px;line-height:1.55}
 .donation-mosque-info svg{width:16px;height:16px;flex:0 0 auto;color:#e4caa4}
 .donation-card-note{display:flex;align-items:flex-start;gap:9px;margin:18px 0 0;color:#aebbb7;font-size:10px;line-height:1.6}

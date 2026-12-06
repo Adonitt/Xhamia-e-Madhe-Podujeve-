@@ -6,7 +6,6 @@ import { ArchMark, ArrowIcon } from '../shared/Icons'
 
 export function DonationSection({ locale, t, full = false }: { locale: Locale; t: Copy; full?: boolean }) {
   const bank = mosqueConfig.bankTransfer
-  const address = locale === 'sq' ? mosqueConfig.address : mosqueConfig.addressEn
   const bankFields = [
     { label: t.donateBeneficiary, value: bank.beneficiary, important: false },
     { label: t.donateBank, value: bank.bankName, important: false },
@@ -48,8 +47,9 @@ export function DonationSection({ locale, t, full = false }: { locale: Locale; t
           </dl>
 
           <div className="donation-mosque-info">
-            <span>{t.donateMosqueAddress}</span>
-            <a href={mosqueConfig.mapUrl} target="_blank" rel="noopener noreferrer">{address}<ArrowIcon diagonal /></a>
+            <span className="donation-contact-heading">{t.donateContactLabel}</span>
+            <strong>Imer Hajdini</strong>
+            <a href="tel:+38344300205">+383 44 300 205</a>
           </div>
           <p className="donation-card-note"><span aria-hidden="true">✦</span>{t.donateSecurityNote}</p>
         </aside>

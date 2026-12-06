@@ -26,6 +26,7 @@ const videos: YouTubeVideo[] = [
   { image: '/assets/foto 2 brenda.jpeg', title: { sq: 'Mësime dhe këshilla për të rinjtë', en: 'Lessons and advice for young people' }, category: { sq: 'Të rinjtë', en: 'Young people' } },
   { image: '/assets/foto 1 jashte.jpeg', title: { sq: 'Pamje nga një aktivitet i komunitetit', en: 'Scenes from a community activity' }, category: { sq: 'Aktivitet', en: 'Activity' } },
   { image: '/assets/foto 2 jashte.jpeg', title: { sq: 'Një ditë në Xhaminë e Madhe', en: 'A day at the Grand Mosque' }, category: { sq: 'Bashkësia', en: 'Community' } },
+  { image: '/assets/foto 2 jashte.jpeg', title: { sq: 'Një ditë në Xhaminë e Madhe', en: 'A day at the Grand Mosque' }, category: { sq: 'Bashkësia', en: 'Community' } }
 ]
 
 function VideoCard({ video, locale, label, publishedLabel, datePending }: { video: YouTubeVideo; locale: Locale; label: string; publishedLabel: string; datePending: string }) {

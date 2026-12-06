@@ -16,7 +16,6 @@ svg{display:block}
 .header-inner{height:78px;display:flex;align-items:center;gap:36px}
 .brand{display:inline-flex;align-items:center;gap:12px;min-width:max-content}
 .arch-mark{width:38px;height:45px;color:var(--bronze)}
-.brand-logo{width:48px;height:48px;flex:0 0 auto;border-radius:50%;object-fit:cover}
 .brand-text{display:flex;flex-direction:column;line-height:1}
 .brand-text strong{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:25px;letter-spacing:-.025em}
 .brand-text small{margin-top:5px;letter-spacing:.28em;font-size:9px;font-weight:700;color:var(--bronze-light)}

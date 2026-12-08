@@ -4,8 +4,7 @@ import { pagePath, type Locale } from '../../content'
 import type { Copy } from '../../types'
 import { SectionHeading } from '../shared/SectionHeading'
 
-const channelUrl = ''
-const videoLinkPlaceholder = 'https://www.youtube.com/'
+const channelUrl = 'https://www.youtube.com/channel/UCnY3Dxx_iuU0hSXM7nIAihw'
 
 type YouTubeVideo = {
   image: string
@@ -48,9 +47,9 @@ function VideoCard({ video, locale, label, publishedLabel, datePending }: { vide
 
   return <a
     className="youtube-card youtube-card-body youtube-card-linked"
-    href={video.url || videoLinkPlaceholder}
+    href={video.url || channelUrl}
     target="_blank"
-    rel="noreferrer"
+    rel="noopener noreferrer"
   >{content}</a>
 }
 
@@ -70,9 +69,7 @@ export function YouTubeCallout({ locale, t }: { locale: Locale; t: Copy }) {
 export function YouTubeVideosSection({ locale, t }: { locale: Locale; t: Copy }) {
   const [visibleCount, setVisibleCount] = useState(6)
   const visibleVideos = videos.slice(0, visibleCount)
-  const channelAction = channelUrl
-    ? <a className="button button-bronze youtube-channel-link" href={channelUrl} target="_blank" rel="noreferrer">{t.youtubeChannelLink}</a>
-    : <button className="button button-bronze youtube-channel-link" type="button" disabled title={t.youtubeChannelPending}>{t.youtubeChannelLink}</button>
+  const channelAction = <a className="button button-bronze youtube-channel-link" href={channelUrl} target="_blank" rel="noopener noreferrer">{t.youtubeChannelLink}</a>
 
   return <section className="section section-youtube" id="youtube">
     <div className="container">
